@@ -41,6 +41,7 @@ cat /etc/passwd
 ```
 hasilnya:
 
+![server2-pengecekan-user-dan-hak-akses](../img/server2-pengecekan-user-dan-hak-akses.png)
 
 ## Firewall Status
 
@@ -49,7 +50,7 @@ sudo systemctl status firewalld
 sudo firewall-cmd --list-all
 ```
 hasilnya:
-
+![server2-pengecekan-status-firewall](../img/server2-pengecekan-status-firewall.png)
 
 ## Update & Patch System
 
@@ -58,8 +59,7 @@ sudo dnf check-update
 ```
 
 hasilnya:
-
-
+![server2-penegeekan-update-patch-sistem](../img/server2-penegeekan-update-patch-sistem.png)
 
 dnf belum terupdate dengan patch yang terbaru, yaitu tanggal 24 maret 2026.
 
@@ -71,7 +71,7 @@ sudo getent group wheel
 cat /etc/passwd
 ```
 hasilnya:
-
+![server3-pengecekan-user-dan-hak-akses](../img/server3-pengecekan-user-dan-hak-akses.png)
 
 ## Firewall Status
 
@@ -80,7 +80,7 @@ sudo systemctl status firewalld
 sudo firewall-cmd --list-all
 ```
 hasilnya:
-
+![server3-pengecekan-firewall](../img/server3-pengecekan-firewall.png)
 
 ## Update & Patch System
 
@@ -89,7 +89,7 @@ sudo dnf check-update
 ```
 
 hasilnya:
-
+![server3-pengecekan-update-patch-system](../img/server3-pengecekan-update-patch-system.png)
 
 
 dnf belum terupdate dengan patch yang terbaru, yaitu tanggal 24 maret 2026.
